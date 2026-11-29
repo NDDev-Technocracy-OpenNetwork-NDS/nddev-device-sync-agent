@@ -2769,7 +2769,7 @@ dependencies = [
  "nddev-device-sync-application",
  "nddev-device-sync-domain",
  "nddev-device-sync-http-signatures",
- "nddev-device-sync-telemetry",
+ "nddev-device-sync-telemetry 0.0.1-alpha.11 (git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=4f8c36ec4d54f1560ad39fc28b1f95c6bf763727)",
  "opentelemetry",
  "opentelemetry_sdk",
  "reqwest",
@@ -2828,7 +2828,7 @@ dependencies = [
  "nddev-device-sync-github",
  "nddev-device-sync-remote",
  "nddev-device-sync-sysinfo",
- "nddev-device-sync-telemetry",
+ "nddev-device-sync-telemetry 0.0.1-alpha.11 (git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=3f823c2baef6bd07887f87284b31f5227ab82689)",
  "nddev-device-sync-updater",
  "opentelemetry-proto",
  "prost",
@@ -2857,7 +2857,7 @@ dependencies = [
  "futures-util",
  "getrandom 0.4.3",
  "nddev-device-sync-adapter-io",
- "nddev-device-sync-telemetry",
+ "nddev-device-sync-telemetry 0.0.1-alpha.11 (git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=4f8c36ec4d54f1560ad39fc28b1f95c6bf763727)",
  "opentelemetry",
  "opentelemetry_sdk",
  "percent-encoding",
@@ -2954,7 +2954,7 @@ dependencies = [
  "nddev-device-sync-adapter-io",
  "nddev-device-sync-application",
  "nddev-device-sync-domain",
- "nddev-device-sync-telemetry",
+ "nddev-device-sync-telemetry 0.0.1-alpha.11 (git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=4f8c36ec4d54f1560ad39fc28b1f95c6bf763727)",
  "nddev-device-sync-vault",
  "reqwest",
  "rustix",
@@ -3010,6 +3010,33 @@ dependencies = [
 [[package]]
 name = "nddev-device-sync-telemetry"
 version = "0.0.1-alpha.11"
+source = "git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=3f823c2baef6bd07887f87284b31f5227ab82689#3f823c2baef6bd07887f87284b31f5227ab82689"
+dependencies = [
+ "android_log-sys",
+ "futures",
+ "gloo-timers",
+ "js-sys",
+ "jsonschema",
+ "opentelemetry",
+ "opentelemetry-proto",
+ "opentelemetry_sdk",
+ "prost",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "time",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+ "uuid",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-time",
+]
+
+[[package]]
+name = "nddev-device-sync-telemetry"
+version = "0.0.1-alpha.11"
 source = "git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=4f8c36ec4d54f1560ad39fc28b1f95c6bf763727#4f8c36ec4d54f1560ad39fc28b1f95c6bf763727"
 dependencies = [
  "android_log-sys",
@@ -3056,7 +3083,7 @@ dependencies = [
  "nddev-device-sync-accounts",
  "nddev-device-sync-application",
  "nddev-device-sync-domain",
- "nddev-device-sync-telemetry",
+ "nddev-device-sync-telemetry 0.0.1-alpha.11 (git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=4f8c36ec4d54f1560ad39fc28b1f95c6bf763727)",
  "ring",
  "rusqlite",
  "serde",
@@ -3089,7 +3116,7 @@ dependencies = [
  "nddev-device-sync-adapter-io",
  "nddev-device-sync-domain",
  "nddev-device-sync-github",
- "nddev-device-sync-telemetry",
+ "nddev-device-sync-telemetry 0.0.1-alpha.11 (git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-observability?rev=3f823c2baef6bd07887f87284b31f5227ab82689)",
  "nddev-device-sync-vault",
  "reqwest",
  "serde_json",
