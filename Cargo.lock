@@ -2914,10 +2914,10 @@ dependencies = [
 [[package]]
 name = "nddev-device-sync-clipboard"
 version = "0.0.1-alpha.7"
-source = "git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-clipboard?rev=0650bedc253dc9f67d06c1b2b2ea80eef46d87e8#0650bedc253dc9f67d06c1b2b2ea80eef46d87e8"
+source = "git+https://github.com/NDDev-Technocracy-OpenNetwork-NDS/nddev-device-sync-clipboard?rev=81527c98d96e9438b750181aec8bb992342bfc95#81527c98d96e9438b750181aec8bb992342bfc95"
 dependencies = [
  "arboard",
- "jni 0.22.4",
+ "jni 0.21.1",
  "js-sys",
  "nddev-device-sync-accounts",
  "nddev-device-sync-adapter-io",
