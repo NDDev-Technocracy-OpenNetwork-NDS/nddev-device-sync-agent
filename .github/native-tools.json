@@ -3,64 +3,68 @@
   "assets": [
     {
       "repository": "EmbarkStudios/cargo-deny",
-      "asset": 471598214,
-      "size": 4936832,
-      "sha256": "9f12ed4c49936e09b48bf862b595cde2fe64fcbd9d74dfacac6131ca824c8d5f",
-      "file": "cargo-deny-0.20.2-x86_64-unknown-linux-musl.tar.gz",
+      "tag": "0.22.2",
+      "asset": 801043672,
+      "size": 5045939,
+      "sha256": "9f831cfb5d03a5093c0810091a7bd3b5e4724a1288cbe5718d8ce8cef2590adf",
+      "file": "cargo-deny-0.22.2-x86_64-unknown-linux-musl.tar.gz",
       "members": [
         {
-          "path": "cargo-deny-0.20.2-x86_64-unknown-linux-musl/cargo-deny",
+          "path": "cargo-deny-0.22.2-x86_64-unknown-linux-musl/cargo-deny",
           "file": "cargo-deny",
-          "size": 8844624,
-          "sha256": "b329e25933d01c36dd7c47d84ea5716694f9b7caf53a5003d45674703a8ed54a",
+          "size": 9049584,
+          "sha256": "da62dad53fba572b3757248afee158e1d9e235f87d4e4956bf6d197ee9d6abc2",
           "executable": true
         }
       ]
     },
     {
       "repository": "nextest-rs/nextest",
-      "asset": 703602745,
-      "size": 9792418,
-      "sha256": "6b284d6fde9670dfb6ee10ea9d9abbc85f95643d3f592472d420d82e257b3a6c",
-      "file": "cargo-nextest-0.9.151-x86_64-unknown-linux-musl.tar.gz",
+      "tag": "cargo-nextest-0.9.152",
+      "asset": 745393828,
+      "size": 10009996,
+      "sha256": "521c5f790ed07ee69d0a88403d9d86a8c8ab27977f12fc73f22aa4e7e14a0f71",
+      "file": "cargo-nextest-0.9.152-x86_64-unknown-linux-musl.tar.gz",
       "members": [
         {
           "path": "cargo-nextest",
           "file": "cargo-nextest",
-          "size": 27128632,
-          "sha256": "559f38665a6fbb6a18900d7172cf7e9c9155d96916452209b91cdd9d30c80f4d",
+          "size": 27770528,
+          "sha256": "48b24b85406132894d2fe89d25fd8397e92afe3027ded337ca99f09f92c783d5",
           "executable": true
         }
       ]
     },
     {
       "repository": "Boshen/cargo-shear",
-      "asset": 580851857,
-      "size": 1587250,
-      "sha256": "9004df4eb031a456026c4326ae0d0ce545321527a67be90f4524c1be729dc40e",
+      "tag": "v1.14.1",
+      "asset": 742156892,
+      "size": 1599396,
+      "sha256": "7b4cec5ec12e22717670721ace1edbd97a65cb9e08864466d292a3009bb85d1a",
       "file": "cargo-shear-x86_64-unknown-linux-musl.tar.gz",
       "members": [
         {
           "path": "cargo-shear",
           "file": "cargo-shear",
-          "size": 3664400,
-          "sha256": "66c6f91695d654846becf97df2c1083545003e28f79389e93b44e8cb0d15ac70",
+          "size": 3668624,
+          "sha256": "d6d63ebf63ecbc70a3671badbe3a9b3b386e9c58c428884d9c26757a392ab024",
           "executable": true
         }
       ]
     },
     {
       "repository": "rustsec/rustsec",
-      "asset": 439292222,
-      "size": 6648968,
-      "sha256": "7fb9497f8594b389e5fce5ef9b92db08432996895b2e0c5a0167a69ed445c428",
-      "file": "cargo-audit-x86_64-unknown-linux-musl-v0.22.2.tgz",
+      "tag": "cargo-audit/v0.23.0",
+      "asset": 731642913,
+      "size": 6481356,
+      "sha256": "4f01c74ed84b2dffd0b1d37012a62cdf2a92c96e25bdf8eec7fcc0d4d3eb7811",
+      "file": "cargo-audit-x86_64-unknown-linux-musl-v0.23.0.tgz",
       "members": [
         {
-          "path": "cargo-audit-x86_64-unknown-linux-musl-v0.22.2/cargo-audit",
+          "path": "cargo-audit-x86_64-unknown-linux-musl-v0.23.0/cargo-audit",
           "file": "cargo-audit",
-          "size": 15401728,
-          "sha256": "66f9c8f530950d106c1869ce27ef5a4008bcea53c7716c3ed8117586337ee7d8",
+          "size": 15084320,
+          "sha256": "ae133cc7bdfc6d61d1f9d000da3259423f1a232e6275e9ade45b4b4c67207b64",
           "executable": true
         }
       ]
